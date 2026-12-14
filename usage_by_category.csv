@@ -1,0 +1,10 @@
+category,owned,used,wears,wears_per_item,pct_used
+jacket,3,3,29,9.67,100.0
+zip_sweater,8,6,30,3.75,75.0
+jeans,15,10,49,3.27,66.7
+long_sleeve,18,11,55,3.06,61.1
+sweatpants,10,4,29,2.9,40.0
+sports_shorts,5,3,8,1.6,60.0
+short_sleeve,16,9,20,1.25,56.2
+sweater,20,10,17,0.85,50.0
+top,30,12,21,0.7,40.0

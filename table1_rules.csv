@@ -1,0 +1,6 @@
+antecedent,consequent,support,confidence,lift
+"short_sleeve, zip_sweater",sweatpants,0.12,0.78,1.73
+sports_shorts,long_sleeve,0.12,1.0,1.46
+"long_sleeve, sweatpants",zip_sweater,0.18,0.65,1.39
+"long_sleeve, top",jacket,0.13,0.62,1.37
+"jacket, long_sleeve",jeans,0.3,0.9,1.29

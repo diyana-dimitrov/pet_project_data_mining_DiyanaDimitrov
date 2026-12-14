@@ -1,0 +1,4 @@
+antecedent,consequent,support,confidence,lift
+long_sleeve_04,sweatpants_01,0.067,0.667,5.714
+zip_sweater_03,jeans_03,0.083,0.625,4.167
+sweatpants_04,long_sleeve_01,0.067,0.8,3.2
